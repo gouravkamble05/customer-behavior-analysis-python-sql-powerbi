@@ -72,7 +72,7 @@ The Power BI dashboard provides an interactive view of the analyzed data.
 
 **Dashboard Preview:**
 
-![Power BI Dashboard](Images\dashboard.preview.png")
+![Power BI Dashboard]E:\Customer_shopping_Behavior_Project\Images\dashboard.preview.png
 
 ## 6. Results & Insights
 
